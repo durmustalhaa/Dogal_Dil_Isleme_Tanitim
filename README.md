@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤟 İşaret Dili → Türkçe Cümle → Ses
+# İşaret Dili → Türkçe Cümle → Ses
 
 **Kamerada yapılan işaretleri (ASL) tanır, Türkçe cümleye çevirir ve sesli okur.**
 
@@ -53,15 +53,15 @@ flowchart LR
 
 | Konu | İşaretler |
 |---|---|
-| 👋 Selamlaşma ve cevap | HELLO merhaba · GOODBYE güle güle · YES evet · NO hayır · PLEASE lütfen · THANK_YOU teşekkürler |
-| ❓ Soru | WHERE nerede · WHO kim · WHY neden |
-| 🏥 Sağlık | SICK hasta · HURT ağrı · HEAD baş · EYE göz |
-| 🍽️ Yiyecek ve içecek | WATER su · DRINK içecek · MILK süt · FOOD yemek · CHOCOLATE çikolata · HUNGRY aç · THIRSTY susamış · HOT sıcak |
-| 🙂 Duygu ve durum | HAPPY mutlu · SAD üzgün · SLEEPY uykulu · FINE iyi · BAD kötü · LIKE beğendim |
-| 👪 Aile ve hayvan | MOM anne · DAD baba · BROTHER kardeş · GRANDMA büyükanne · GRANDPA dede · CHILD çocuk · CAT kedi · DOG köpek |
-| 🏠 Yer ve eşya | HOME ev · BATHROOM tuvalet · CAR araba · BOOK kitap |
-| ✋ Eylem | GO git · WAIT bekleyin · GIVE verin · OPEN açık · CLOSE kapalı · FINISH bitti |
-| 🕐 Zaman | NOW şimdi · LATER sonra · TOMORROW yarın · YESTERDAY dün · NIGHT gece |
+| Selamlaşma ve cevap | HELLO merhaba · GOODBYE güle güle · YES evet · NO hayır · PLEASE lütfen · THANK_YOU teşekkürler |
+| Soru | WHERE nerede · WHO kim · WHY neden |
+| Sağlık | SICK hasta · HURT ağrı · HEAD baş · EYE göz |
+| Yiyecek ve içecek | WATER su · DRINK içecek · MILK süt · FOOD yemek · CHOCOLATE çikolata · HUNGRY aç · THIRSTY susamış · HOT sıcak |
+| Duygu ve durum | HAPPY mutlu · SAD üzgün · SLEEPY uykulu · FINE iyi · BAD kötü · LIKE beğendim |
+| Aile ve hayvan | MOM anne · DAD baba · BROTHER kardeş · GRANDMA büyükanne · GRANDPA dede · CHILD çocuk · CAT kedi · DOG köpek |
+| Yer ve eşya | HOME ev · BATHROOM tuvalet · CAR araba · BOOK kitap |
+| Eylem | GO git · WAIT bekleyin · GIVE verin · OPEN açık · CLOSE kapalı · FINISH bitti |
+| Zaman | NOW şimdi · LATER sonra · TOMORROW yarın · YESTERDAY dün · NIGHT gece |
 
 ## Sonuçlar
 
